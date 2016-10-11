@@ -3,5 +3,5 @@
 Contains gifs for homework
 
 ## Homework
-*[Image from internet]()
-*[Temp Data Save]()
+* [Image from internet]()
+* [Temp Data Save]()
